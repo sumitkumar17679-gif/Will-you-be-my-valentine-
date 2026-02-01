@@ -1,1 +1,29 @@
-# Will-you-be-my-valentine-
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <img 
+      src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" 
+      alt="Two cute cats"
+      class="cat-gif"
+    >
+
+    <h1>Will you be my Valentine? 💌</h1>
+    <p id="message">Two cats are waiting for your answer 🐱🐱🥺</p>
+
+    <div class="buttons">
+      <button id="yes">Yes 💖</button>
+      <button id="no">No 🙈</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html># Will-you-be-my-valentine-
